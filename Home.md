@@ -1,0 +1,5 @@
+# Sidebar 
+“REST APIs are web services that let you make requests for resources through URL (Uniform Resource Locator) path. You also supply the operation to be performed with the path through a method (e.g. GET, CREATE, DELETE). As with other web services, the request and responses travel via HTTP (HyperText Transfer Protocol) across the web, and servers receiving the requests are language agnostic about the request (not required to be a specific programming language). Responses are typically returned in JSON or XML formats. REST APIs have many different paths (endpoints) with various parameters you can configure to determine the results you want. ” 
+
+## another sidebar
+The REST architecture enforces a unidirectional interaction path between the client and the server, where the client initiates the communication by sending a request to the server, and the server responds with the requested data. REST architecture does not allow servers to make requests or clients to make responses. This approach ensures that the two parties are independent of each other.
